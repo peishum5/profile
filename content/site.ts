@@ -79,7 +79,7 @@ export const site = {
   name: { ja: "名越 俊平", en: "Shumpei Nagoshi" },
   nameReading: { ja: "なごし しゅんぺい", en: "Nagoshi Shumpei" },
   tagline: {
-    ja: "科学者 / マジシャン / 体験製作者",
+    ja: "科学者 / マジシャン / 体験デザイナー",
     en: "Scientist / Magician / Experience Maker",
   },
   // ヒーロー下部の所在地。日英で表記が同じなので L10n にしない。
@@ -93,13 +93,13 @@ export const site = {
   about: {
     heading: { ja: "プロフィール", en: "Profile" },
     body: {
-      ja: "京都の8E6株式会社 代表取締役。神社仏閣・祭・芸能を体験にするツアーやショーの制作（日本語・英語）と、それを支えるAI研修、企業向けのR&D（画像認識AIの構築や、データ基盤の構築）を行なっています。",
-      en: "CEO of 8E6 Inc. in Kyoto. I produce tours and shows that turn shrines, temples, festivals, and performing arts into experiences (in Japanese and English), and support them with AI training and R&D for companies — building image-recognition AI and data infrastructure.",
+      ja: "京都で8E6株式会社の代表取締役をしています。神社仏閣・祭り・芸能を題材にした体験型のツアーやショーを日本語と英語で制作するほか、AI研修と、企業向けのR&D（画像認識AIやデータ基盤の構築）を行っています。",
+      en: "I am the CEO of 8E6 Inc. in Kyoto. I produce tours and shows, in Japanese and English, that turn shrines, temples, festivals, and performing arts into experiences. Alongside that, I run AI training and R&D for companies — building image-recognition AI and data infrastructure.",
     },
     // 自己紹介（出身・歩み・人となり）。空行（\n\n）が段落の区切りになる。
     personal: {
-      ja: "鹿児島で生まれ、幼稚園の4年間をインドネシア・スラバヤで、小学校のうち3年間は同級生もいないような離島で過ごしました。中学から鹿児島ラ・サール中学・高校へ進み、京都大学理学部へ。\n\n大学時代はマジックにのめり込み、マジックバーに出演したり、コンテストに出たりしていました。大学院では宇宙物理学の研究に没頭し、超巨大ブラックホールの光度変動に関する研究で博士号を取得しました。学位を取った後は旅に出ながら特別研究員として研究を続けました。\n\n現在は生成AIに惚れ込んで毎日使い込みながら、マジック・ものづくり・経営・R&Dと、興味の向くままに手を動かしています。物理の研究のような緻密な議論も、マジック製作のように自由に試行錯誤するような大胆な発想も、両方とも好きです。",
-      en: "Born in Kagoshima, I spent four years of kindergarten in Surabaya, Indonesia, and three years of elementary school on a remote island with no classmates my age. From junior high I attended Kagoshima La Salle Junior and Senior High School, then went on to the Faculty of Science at Kyoto University.\n\nAs an undergraduate I threw myself into magic, performing at magic bars and entering contests. In graduate school I immersed myself in astrophysics, earning my PhD with research on the luminosity variations of supermassive black holes. After earning my degree, I continued my research as a research fellow while traveling.\n\nThese days I am in love with generative AI, using it every day, while following my curiosity across magic, making things, business, and R&D. I enjoy both the rigorous reasoning of physics research and the bold ideas that come from experimenting freely, the way I do when creating magic.",
+      ja: "鹿児島で生まれ、幼少期の4年間をインドネシアのスラバヤで、小学校のうち3年間を同級生が一人もいない離島で過ごしました。中学からは鹿児島のラ・サール中学・高校に進み、その後、京都大学理学部に入学しました。\n\n大学時代はマジックにのめり込み、マジックバーに出演したり、コンテストに挑戦したりしていました。大学院では宇宙物理学に没頭し、超巨大ブラックホールの明るさの変動をテーマに博士号を取得しました。その後は各地を旅しながら、特別研究員として研究を続けました。\n\n現在は生成AIに惚れ込み、毎日使い倒しながら、マジック・ものづくり・経営・R&Dと、興味の向くままに手を動かしています。物理の研究のような緻密な議論も、マジックづくりのような自由で大胆な試行錯誤も、どちらも好きです。",
+      en: "Born in Kagoshima, I spent four years of my early childhood in Surabaya, Indonesia, and three years of elementary school on a remote island with no classmates my age. From junior high I attended Kagoshima La Salle Junior and Senior High School, then went on to the Faculty of Science at Kyoto University.\n\nAs an undergraduate I threw myself into magic, performing at magic bars and entering contests. In graduate school I immersed myself in astrophysics, earning my PhD with research on the luminosity variations of supermassive black holes. After earning my degree, I continued my research as a research fellow while traveling.\n\nThese days I am in love with generative AI, using it every day, while following my curiosity across magic, making things, business, and R&D. I enjoy both the rigorous reasoning of physics research and the bold ideas that come from experimenting freely, the way I do when creating magic.",
     },
   },
 
@@ -108,42 +108,42 @@ export const site = {
   capabilities: {
     heading: { ja: "できること", en: "Capabilities" },
     lead: {
-      ja: "お仕事の依頼を検討している方へ",
+      ja: "お仕事のご依頼をご検討中の方へ",
       en: "For those considering working with me",
     },
     items: [
       {
         title: { ja: "Web・デジタル制作", en: "Web & Digital Production" },
         summary: {
-          ja: "Webサイトの企画・制作・運用。要件の整理から実装、公開後の改善まで一貫して対応します。",
+          ja: "Webサイトの企画・制作・運用を行います。要件の整理から実装、公開後の改善まで一貫して対応します。",
           en: "Planning, building, and running websites — from organizing requirements through implementation to post-launch improvement.",
         },
       },
       {
         title: { ja: "生成AI活用・自動化", en: "Generative AI & Automation" },
         summary: {
-          ja: "生成AIを日々使い込み、開発・制作・調査・自動化に活用します。そのノウハウを共有する講座（AI自走塾）も運営しています。",
+          ja: "生成AIを開発・制作・調査・自動化に活用します。日々使う中で得たノウハウを伝える講座（AI自走塾）も運営しています。",
           en: "I work with generative AI daily — applying it to development, production, research, and automation — and run a course (SelfPilot AI) to share the know-how.",
         },
       },
       {
         title: { ja: "リサーチ・データ分析", en: "Research & Data Analysis" },
         summary: {
-          ja: "大規模データの収集・解析と、結果を根拠とともに分かりやすくまとめること。時間軸天文学で培った時系列データの解析や、画像認識も扱います。",
+          ja: "大規模データを収集・解析し、結果を根拠とともに分かりやすくまとめます。時間軸天文学で身につけた時系列データの解析や、画像認識も扱います。",
           en: "Collecting and analyzing large datasets and communicating findings with evidence — including time-series analysis and image recognition honed in time-domain astronomy.",
         },
       },
       {
         title: { ja: "体験設計・演出", en: "Experience Design & Direction" },
         summary: {
-          ja: "マジックで培った体験構成力を土台に、イベントや場の演出、実演、そして人の関心を引き記憶に残る体験の設計まで。",
+          ja: "マジックで培った構成力を土台に、イベントや場の演出、実演、記憶に残る体験の設計まで行います。",
           en: "Drawing on the experience-composition skills honed through magic — directing events and spaces, performing, and designing moments people remember.",
         },
       },
       {
         title: { ja: "ものづくり・プロトタイピング", en: "Making & Prototyping" },
         summary: {
-          ja: "電子工作や3Dプリンターを使って、アイデアを素早く試作し形にすること。ソフトからハードまで手を動かします。",
+          ja: "電子工作や3Dプリンターを使って、アイデアを素早く試作して形にします。ソフトからハードまで自分の手で作ります。",
           en: "Using electronics and 3D printing to prototype ideas quickly and make them real — hands-on from software to hardware.",
         },
       },
@@ -296,9 +296,9 @@ export const site = {
   // 追記は items に { group, year, title, summary, meta?, link? } を足すだけ。
   //   group は "service"（サービス）か "other"（その他）。
   works: {
-    heading: { ja: "成果物", en: "Works" },
+    heading: { ja: "実績", en: "Works" },
     lead: {
-      ja: "これまでの成果を、研究・マジック・サービス・著書に分けてまとめています。",
+      ja: "これまでの実績を、研究・マジック・サービス・著書に分けてまとめています。",
       en: "My output, grouped into research, magic, services, and books.",
     },
     items: [
@@ -309,7 +309,7 @@ export const site = {
         title: { ja: "AI自走塾", en: "SelfPilot AI" },
         meta: { ja: "AI教育", en: "AI Education" },
         summary: {
-          ja: "個人事業主・小規模事業者向けのAI講座。土日2日間でホームページを完成・公開し、AIを日々の仕事に活かせるようにする支援プログラム。",
+          ja: "個人事業主・小規模事業者向けのAI講座。土日の2日間で自分のホームページを作って公開し、AIを日々の仕事で使えるようになる。",
           en: "An AI program for solo owners and small businesses — build and publish a website in a weekend, and make AI a daily tool.",
         },
         link: "https://selfpilotai.com/",
@@ -355,7 +355,7 @@ export const site = {
         title: { ja: "HAZE coffee", en: "HAZE coffee" },
         meta: { ja: "コーヒー・ARG", en: "Coffee / ARG" },
         summary: {
-          ja: "謎解きが付属したスペシャルティコーヒー（ARG）。謎解き全般、SNS上での投稿画像制作全般、出演団体の運営を担当。",
+          ja: "謎解き（ARG＝代替現実ゲーム）が付いたスペシャルティコーヒー。謎解きの制作全般、SNS投稿用の画像制作、出演団体の運営を担当。",
           en: "Specialty coffee with a built-in puzzle — an ARG paired with a cup, for a brew you remember.",
         },
         link: "https://hazecoffee.sub.jp",
@@ -406,7 +406,7 @@ export const site = {
         title: { ja: "Inori Message", en: "Inori Message" },
         meta: { ja: "iOSアプリ・SNS", en: "iOS App / Social" },
         summary: {
-          ja: "神社の世界観で願いごとを分かち合うiOSアプリ。賽銭を投げて願いを流すと参道のタイムラインに流れ、見知らぬ参拝者から「祈り」が返ってくる。登録不要・無料。",
+          ja: "神社の世界観で願いごとを分かち合うiOSアプリ。賽銭を投げて願いごとを送ると、参道に見立てたタイムラインに流れ、見知らぬ参拝者から「祈り」が返ってくる。登録不要・無料。",
           en: "An iOS app for sharing wishes in the world of a Shinto shrine. Toss a coin to send a wish down the timeline, and strangers passing through send prayers back. No sign-up, free to use.",
         },
         paused: true,
@@ -439,7 +439,7 @@ export const site = {
           en: "Kindle · in Japanese / July 2026",
         },
         summary: {
-          ja: "中小企業の経営者向けに、生成AIを「便利な道具」から「働く仕組み」に変えるまでの手順をまとめた一冊。最初に任せる業務の選び方、AIへの指示書の書き方、情報漏洩を防ぐ線引き、社内に根づかせる回し方を、30分で読み切れる形に整理した。",
+          ja: "中小企業の経営者向けに、生成AIを「便利な道具」から「働く仕組み」に変えるまでの手順をまとめた一冊。最初に任せる業務の選び方、AIへの指示書の書き方、情報漏洩を防ぐ線引き、社内に定着させる運用の仕方を、30分で読み切れる形に整理した。",
           en: "A short book for owners of small businesses on turning generative AI from a handy tool into a working system — choosing the first task to delegate, writing the brief, drawing the line on information security, and making it stick.",
         },
         link: "https://www.amazon.co.jp/dp/B0HBKJZD7M",
@@ -473,7 +473,7 @@ export const site = {
           en: "Kindle · in English / July 2026",
         },
         summary: {
-          ja: "京都でツアーを運営する立場から、訪日旅行者に向けて日本の作法を英語で解説した一冊。しきたりを「本当に迷惑になること」「気づかれるが誰も言わないこと」「実は誰も気にしていないこと」の三段階に仕分けし、49点の線画とともに理由から説明する。",
+          ja: "京都でツアーを運営する立場から、訪日旅行者に向けて日本の作法を英語で解説した一冊。しきたりを「本当に迷惑になること」「気づかれるが誰も言わないこと」「実は誰も気にしていないこと」の三段階に仕分けし、49点の線画を添えて、理由とあわせて説明する。",
           en: "An etiquette guide for visitors to Japan, written by a working Kyoto tour guide. Every custom is sorted into three temperatures — what causes a real problem, what people quietly notice, and what nobody minds at all — explained with reasons and 49 line illustrations.",
         },
         link: "https://www.amazon.co.jp/dp/B0HBMVHT82",
@@ -580,8 +580,8 @@ export const site = {
           en: "Founded 8E6 Inc., CEO",
         },
         detail: {
-          ja: "2026年10月 京都で設立。神社仏閣・祭・芸能を体験にするツアーと催しの制作、AI研修・AI開発。",
-          en: "Founded in Kyoto in October 2026. Tours and events built around shrines, temples, festivals, and performing arts, plus AI training and development.",
+          ja: "2026年10月 京都で設立。神社仏閣・祭り・芸能を題材にした体験型ツアーやショーの制作、AI研修、企業向けR&D。",
+          en: "Founded in Kyoto in October 2026. Tours and shows built around shrines, temples, festivals, and performing arts, plus AI training and R&D for companies.",
         },
         kind: "career",
         link: "https://8e6.co.jp/",
@@ -613,11 +613,11 @@ export const site = {
       {
         year: "2024",
         title: {
-          ja: "起業準備",
-          en: "Preparation for founding a company",
+          ja: "フリーランス（起業準備期間）",
+          en: "Freelance (while preparing to found a company)",
         },
         detail: {
-          ja: "2024年4月〜2024年12月。フリーランスとして画像認識AIの構築やデータ基盤の構築支援に従事。",
+          ja: "2024年4月〜2024年12月。画像認識AIの構築やデータ基盤の構築支援に従事。",
           en: "Apr 2024 – Dec 2024. Freelance work building image-recognition AI and supporting data-platform development.",
         },
         kind: "career",
@@ -665,7 +665,7 @@ export const site = {
           en: "Visiting Researcher, Chinese Academy of Sciences (Beijing)",
         },
         detail: {
-          ja: "宇宙物理の共同研究に従事。",
+          ja: "宇宙物理学の共同研究に従事。",
           en: "Collaborative research in astrophysics.",
         },
         kind: "career",
@@ -791,7 +791,7 @@ export const site = {
     nav: {
       about: { ja: "プロフィール", en: "Profile" },
       capabilities: { ja: "できること", en: "Capabilities" },
-      works: { ja: "成果物", en: "Works" },
+      works: { ja: "実績", en: "Works" },
       cv: { ja: "経歴", en: "CV" },
       blog: { ja: "ブログ", en: "Writing" },
       contact: { ja: "連絡先", en: "Contact" },

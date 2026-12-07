@@ -47,11 +47,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "名越俊平 — Shumpei Nagoshi",
   description:
-    "名越俊平（Shumpei Nagoshi）の個人サイト。研究成果、経歴（CV）、マジックの実績、そして成果物をまとめています。",
+    "名越俊平（Shumpei Nagoshi）の個人サイト。8E6株式会社 代表取締役。宇宙物理学の研究、マジックの受賞歴、運営中のサービス、著書、経歴をまとめています。",
   openGraph: {
     title: "名越俊平 — Shumpei Nagoshi",
     description:
-      "研究・経歴・マジック・成果物。名越俊平の人物像がわかる個人サイト。",
+      "研究・マジック・サービス・著書・経歴。名越俊平（8E6株式会社 代表取締役）の個人サイト。",
     type: "website",
   },
 };
